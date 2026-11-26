@@ -1,1 +1,11 @@
-g
+name: deploy to server
+
+on: push
+
+jobs: 
+  first_jobs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hola Mundo 
+        run: echo "Hola Mundo"
