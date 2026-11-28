@@ -6,6 +6,7 @@ on:
       - main 
 
 jobs: 
+  
   first_jobs:
     runs-on: ubuntu-latest
 
@@ -16,7 +17,15 @@ jobs:
   second_jobs:
     needs: first_jobs
     runs-on: ubuntu-latest
-    
+
     steps:
-      - name: Hola Mundo 
+      - name: Chao Mundo 
         run: echo "chao Mundo"
+  
+  conditional_job:
+    if: false
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: mundo condicional
+        run: echo "se ejecuta o no"
