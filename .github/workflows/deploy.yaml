@@ -14,7 +14,9 @@ jobs:
         run: echo "Hola Mundo"
 
   second_jobs:
+    needs: first_jobs
     runs-on: ubuntu-latest
+    
     steps:
       - name: Hola Mundo 
         run: echo "chao Mundo"
