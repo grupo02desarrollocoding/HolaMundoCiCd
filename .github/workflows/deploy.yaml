@@ -23,7 +23,7 @@ jobs:
         run: echo "chao Mundo"
   
   conditional_job:
-    if: false
+    if: true
     runs-on: ubuntu-latest
 
     steps:
