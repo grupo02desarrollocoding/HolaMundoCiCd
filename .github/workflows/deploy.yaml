@@ -8,6 +8,7 @@ on:
 jobs: 
   
   first_jobs:
+    name: prerrequisitos
     runs-on: ubuntu-latest
     
     env:
@@ -19,6 +20,7 @@ jobs:
         run: echo "Hola Mundo $NAME es $ID"
 
   second_jobs:
+    name: despues_prerrequisito 
     needs: first_jobs
     runs-on: ubuntu-latest
 
@@ -27,6 +29,7 @@ jobs:
         run: echo "chao Mundo"
   
   conditional_job:
+    name: si_main
     if: ${{ github.ref  == 'refs/heads/main'}}
     runs-on: ubuntu-latest
 
