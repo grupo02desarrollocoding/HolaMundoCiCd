@@ -9,10 +9,14 @@ jobs:
   
   first_jobs:
     runs-on: ubuntu-latest
-
+    
+    env:
+      NAME: cf2026
+      ID: 01  
+    
     steps:
       - name: Hola Mundo 
-        run: echo "Hola Mundo"
+        run: echo "Hola Mundo $NAME es $ID"
 
   second_jobs:
     needs: first_jobs
@@ -23,7 +27,7 @@ jobs:
         run: echo "chao Mundo"
   
   conditional_job:
-    if: true
+    if: ${{ github.ref  == 'refs/heads/main'}}
     runs-on: ubuntu-latest
 
     steps:
